@@ -7,3 +7,9 @@ Companion to John Tripodo's [Hexagon submission 2612.01542](https://hexagonmath.
 - [Earlier Lean milestone](lean/README.md): the supporting-lemma snapshot.
 
 The development and manuscript were primarily AI-generated under John Tripodo's direction. A separate AI read the written proof; no human proof check or peer review is claimed.
+
+## Licensing
+
+The [earlier Lean snapshot](lean/) and the [full Lean release](https://github.com/jjtripodo-lgtm/symmetric-platypus-capacity/tree/5e178f30fb0230a940126a55aa6fecf6eb27f17a) are both licensed under Apache-2.0. See the [snapshot license](lean/LICENSE) and the [full release license](https://github.com/jjtripodo-lgtm/symmetric-platypus-capacity/blob/5e178f30fb0230a940126a55aa6fecf6eb27f17a/LICENSE).
+
+The manuscript is licensed separately under [CC BY 4.0](paper/LICENSE.md).
