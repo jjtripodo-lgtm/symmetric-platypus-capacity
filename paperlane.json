@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.01542",
+      "version": 1,
+      "scope": "The full Lean release checks the coherent-information maximum and its regularization for the fixed symmetric channel. The operational coding theorem is outside these targets.",
+      "results": [
+        {
+          "label": "Theorem 1 (block maximum)",
+          "declaration": "SymmetricPlatypus.max_coherent_information",
+          "source_path": "Solution.lean",
+          "source_line": 103,
+          "note": "Maximum over all joint inputs for m uses is m times log base two of the golden ratio."
+        },
+        {
+          "label": "Theorem 1 (regularized value)",
+          "declaration": "SymmetricPlatypus.quantum_capacity",
+          "source_path": "Solution.lean",
+          "source_line": 109,
+          "note": "The declaration named quantum_capacity evaluates regularized coherent information in bits."
+        }
+      ]
+    }
+  ]
+}
