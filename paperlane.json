@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.01542",
+      "version": 1,
+      "scope": "This branch contains supporting lemmas for the entropy budget. The full block maximum and regularization proofs are on the palomar-lean-only branch at 5e178f30fb0230a940126a55aa6fecf6eb27f17a.",
+      "results": [
+        {
+          "label": "Lemma 3 (conditional induction)",
+          "declaration": "PlatypusBudgetInduction.iterate",
+          "source_path": "lean/PlatypusBudgetInduction.lean",
+          "source_line": 23,
+          "note": "Abstract induction assuming the one-site and surviving-site estimates. This step alone does not establish the entropy budget."
+        }
+      ]
+    }
+  ]
+}
